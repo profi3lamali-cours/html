@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>احترف HTML وCSS في 20 ساعة</title>
+<meta name="description" content="منصة مجانية لتعلم HTML وCSS من الصفر إلى الاحتراف خلال 20 ساعة فقط، بالعربية، مع أمثلة حية ومشاريع عملية جزائرية.">
+
+<meta property="og:title" content="احترف HTML وCSS في 20 ساعة">
+<meta property="og:description" content="من أول صفحة ويب... إلى تصميم مواقع احترافية.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="icons/icon-32.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#14171C">
+
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "احترف HTML وCSS في 20 ساعة",
+  "description": "دورة مجانية بالعربية لتعلم HTML وCSS من الصفر عبر 20 درسًا تفاعليًا.",
+  "provider": { "@type": "Organization", "name": "مبادئ أولية إعلام آلي" }
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="icons/icon-192.png" alt="">
+      <span>احترف HTML وCSS<small>في 20 ساعة</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="pages/lessons.html">الدروس</a>
+      <a href="pages/snippets.html">مكتبة الأكواد</a>
+      <a href="pages/editor.html">المحرر الحر</a>
+      <a href="pages/projects.html">المشاريع</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle title="الوضع الليلي">🌙</button>
+      <button class="icon-btn nav-toggle" aria-label="القائمة" aria-expanded="false">☰</button>
+      <a class="btn btn-primary btn-sm" href="pages/lessons.html">ابدأ الآن</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="reveal in-view">
+      <span class="eyebrow">20 ساعة · بالعربية · مجانًا بالكامل</span>
+      <h1>احترف <span class="accent-orange">HTML</span> و<span class="accent-blue">CSS</span> في 20 ساعة</h1>
+      <p class="lead">من أول صفحة ويب... إلى تصميم مواقع احترافية. تعلّم خطوة بخطوة، بأمثلة حية تقدر تعدّل عليها فورًا، وبمشاريع حقيقية بنكهة جزائرية.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="pages/lessons.html">ابدأ الآن ←</a>
+        <a class="btn btn-ghost" href="pages/snippets.html">تصفّح مكتبة الأكواد</a>
+        <button class="btn btn-ghost" data-install-btn hidden>📲 ثبّت التطبيق</button>
+      </div>
+      <div class="hero-stats">
+        <div><strong>20</strong><span>ساعة تعليمية</span></div>
+        <div><strong>55+</strong><span>مثال جاهز</span></div>
+        <div><strong>13</strong><span>مشروعًا عمليًا</span></div>
+      </div>
+    </div>
+
+    <div class="hero-demo reveal in-view">
+      <div class="hero-demo-bar"><span></span><span></span><span></span></div>
+      <div class="hero-demo-body">
+        <div class="hero-demo-code" id="heroCode"></div>
+        <div class="hero-demo-preview">
+          <div class="mini-card" id="heroPreview">
+            <h4>مرحبًا يا سارة</h4>
+            <p>ابدئي رحلتك اليوم</p>
+            <span class="mini-btn">ابدئي</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal in-view">
+      <span class="eyebrow">المسار التعليمي</span>
+      <h2>20 ساعة مقسّمة بعناية</h2>
+      <p>من الوسم الأول في HTML إلى مشروعك النهائي الكامل، كل ساعة تبني على التي قبلها.</p>
+    </div>
+    <div class="path-grid" id="pathPreview"></div>
+    <div style="text-align:center; margin-top:26px;">
+      <a class="btn btn-ghost" href="pages/lessons.html">شاهد كل الساعات العشرين ←</a>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--surface); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head reveal in-view">
+      <span class="eyebrow">ما يميّز المنصة</span>
+      <h2>تعلّم عملي من أول دقيقة</h2>
+    </div>
+    <div class="features-grid">
+      <div class="card feature reveal in-view">
+        <div class="ico" style="background:rgba(255,107,53,.12); color:var(--html-orange);">▶</div>
+        <h3>معاينة حية فورية</h3>
+        <p>كل مثال كود يظهر بجانبه نتيجته مباشرة داخل التطبيق، بدون أي إعداد.</p>
+      </div>
+      <div class="card feature reveal in-view">
+        <div class="ico" style="background:rgba(61,139,255,.12); color:var(--css-blue);">⎘</div>
+        <h3>نسخ بضغطة واحدة</h3>
+        <p>انسخ كود HTML أو CSS لأي مثال أو مشروع واستعمله في تجاربك مباشرة.</p>
+      </div>
+      <div class="card feature reveal in-view">
+        <div class="ico" style="background:rgba(47,191,113,.12); color:var(--success);">✓</div>
+        <h3>حفظ تقدّمك تلقائيًا</h3>
+        <p>يتذكّر التطبيق الدروس التي أكملتها ويحسب نسبة تقدّمك في كل زيارة.</p>
+      </div>
+      <div class="card feature reveal in-view">
+        <div class="ico" style="background:rgba(20,23,30,.08); color:var(--text);">📲</div>
+        <h3>يعمل بدون إنترنت</h3>
+        <p>ثبّت التطبيق على هاتفك وتابع دروسك حتى بدون اتصال دائم بالشبكة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container reveal in-view" style="text-align:center;">
+    <span class="eyebrow">جاهز؟</span>
+    <h2 style="margin-bottom:16px;">أول صفحة ويب لك تبعد عنك 45 دقيقة فقط</h2>
+    <a class="btn btn-primary" href="pages/lessons.html">ابدأ الساعة الأولى مجانًا ←</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px;">
+          <img class="brand-mark" src="icons/icon-192.png" alt="">
+          <span>احترف HTML وCSS<small>في 20 ساعة</small></span>
+        </div>
+        <p style="color:var(--text-muted); font-size:.85rem; max-width:32ch;">منصة تعليمية مجانية بالعربية لتعلم تطوير الويب من الصفر.</p>
+      </div>
+      <div class="footer-social">
+        <a href="#" id="fbLink" title="Facebook" aria-label="فيسبوك: مبادئ أولية إعلام آلي">📘</a>
+        <a href="#" id="igLink" title="Instagram" aria-label="إنستغرام: prof.i3lam_ali">📷</a>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 احترف HTML وCSS في 20 ساعة — مبادئ أولية إعلام آلي · @prof.i3lam_ali</p>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/lessons-data.js"></script>
+<script src="js/home.js"></script>
+<script>
+  document.getElementById('fbLink').href = SOCIAL_LINKS.facebook;
+  document.getElementById('igLink').href = SOCIAL_LINKS.instagram;
+  document.getElementById('pathPreview').innerHTML = LESSONS_META.slice(0,8).map(l => `
+    <div class="card path-card reveal in-view">
+      <span class="num">الساعة ${String(l.id).padStart(2,'0')}</span>
+      <h3>${l.title}</h3>
+      <p>${l.group}</p>
+    </div>`).join('');
+  initReveal();
+</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المحرر الحر — احترف HTML وCSS في 20 ساعة</title>
+<link rel="icon" href="../icons/icon-32.png">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#14171C">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <img class="brand-mark" src="../icons/icon-192.png" alt="">
+      <span>احترف HTML وCSS<small>في 20 ساعة</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="lessons.html">الدروس</a>
+      <a href="snippets.html">مكتبة الأكواد</a>
+      <a href="editor.html" class="active">المحرر الحر</a>
+      <a href="projects.html">المشاريع</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle title="الوضع الليلي">🌙</button>
+      <button class="icon-btn nav-toggle" aria-label="القائمة" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top:44px;">
+  <div class="container">
+    <div class="section-head" style="text-align:right; margin:0 0 20px;">
+      <span class="eyebrow">جرّب بحرية</span>
+      <h1 style="font-size:1.9rem;">المحرر الحر</h1>
+      <p>اكتب أي كود HTML وCSS وشاهد النتيجة مباشرة. مثالي لتجربة أفكارك بين الدروس.</p>
+    </div>
+
+    <div class="editor-toolbar">
+      <button class="btn btn-primary btn-sm" id="runBtn">▶ تشغيل</button>
+      <button class="btn btn-ghost btn-sm" id="resetBtn">↺ إعادة تعيين</button>
+      <button class="btn btn-ghost btn-sm" id="copyHtmlBtn">📋 نسخ HTML</button>
+      <button class="btn btn-ghost btn-sm" id="copyCssBtn">📋 نسخ CSS</button>
+    </div>
+
+    <div class="editor-wrap">
+      <div class="editor-col">
+        <div class="editor-col-head"><span>HTML</span></div>
+        <textarea id="editorHtml" spellcheck="false"></textarea>
+      </div>
+      <div class="editor-col">
+        <div class="editor-col-head"><span>CSS</span></div>
+        <textarea id="editorCss" spellcheck="false"></textarea>
+      </div>
+      <div class="editor-col editor-preview">
+        <div class="editor-col-head" style="direction:rtl;"><span>المعاينة الحية</span></div>
+        <iframe id="editorFrame" title="معاينة المحرر الحر"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-note">© 2026 احترف HTML وCSS في 20 ساعة — مبادئ أولية إعلام آلي · @prof.i3lam_ali</p>
+  </div>
+</footer>
+
+<script src="../js/config.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>

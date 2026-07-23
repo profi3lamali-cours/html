@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كل الدروس — احترف HTML وCSS في 20 ساعة</title>
+<link rel="icon" href="../icons/icon-32.png">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#14171C">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <img class="brand-mark" src="../icons/icon-192.png" alt="">
+      <span>احترف HTML وCSS<small>في 20 ساعة</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="lessons.html" class="active">الدروس</a>
+      <a href="snippets.html">مكتبة الأكواد</a>
+      <a href="editor.html">المحرر الحر</a>
+      <a href="projects.html">المشاريع</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle title="الوضع الليلي">🌙</button>
+      <button class="icon-btn nav-toggle" aria-label="القائمة" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top:44px;">
+  <div class="container">
+    <div class="section-head" style="text-align:right; margin:0 0 28px;">
+      <span class="eyebrow">المسار الكامل</span>
+      <h1 style="font-size:1.9rem;">20 ساعة، خطوة بخطوة</h1>
+      <p>ابدأ من الساعة الأولى، أو تابع من حيث توقفت. الدروس المفتوحة قابلة للتصفح الآن.</p>
+    </div>
+
+    <div class="lessons-toolbar">
+      <div class="search-box">
+        <span>🔍</span>
+        <input type="text" id="lessonSearch" placeholder="ابحث عن درس (مثال: Flexbox، الألوان...)">
+      </div>
+      <div class="progress-pill">
+        <span id="progressLabel">0٪ مكتمل</span>
+        <span class="track"><span class="fill" id="progressFill" style="width:0%"></span></span>
+      </div>
+    </div>
+
+    <div class="lessons-grid" id="lessonsGrid"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-note">© 2026 احترف HTML وCSS في 20 ساعة — مبادئ أولية إعلام آلي · @prof.i3lam_ali</p>
+  </div>
+</footer>
+
+<script src="../js/config.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/lessons-data.js"></script>
+<script src="../js/lessons-list-render.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+const PROJECTS = [
+  { title:'بطاقة شخصية', desc:'بطاقة تعريفية بسيطة بالاسم والمهنة وصورة، تمرين مثالي بعد أول 3 ساعات.', skills:['HTML','CSS Box Model'], lessonId:null, group:'مشاريع مصغّرة' },
+  { title:'سيرة ذاتية (CV)', desc:'صفحة سيرة ذاتية منظمة بأقسام: المهارات، الخبرات، التواصل.', skills:['هيكلة HTML','القوائم'], lessonId:null, group:'مشاريع مصغّرة' },
+  { title:'بطاقة منتج', desc:'بطاقة تعرض منتجًا واحدًا مع السعر بالدينار الجزائري وزر شراء.', skills:['Flexbox','الألوان'], lessonId:null, group:'مشاريع مصغّرة' },
+  { title:'بطاقة أسعار', desc:'مقارنة بين خطط مختلفة (بداية، احترافي، مؤسسة) في صف واحد.', skills:['Flexbox','Box Model'], lessonId:null, group:'مشاريع مصغّرة' },
+  { title:'قائمة مطعم (Menu)', desc:'عرض أصناف الطعام والأسعار بشكل منظم باستعمال الجداول أو Grid.', skills:['الجداول','Grid'], lessonId:null, group:'مشاريع مصغّرة' },
+  { title:'صفحة تسجيل دخول', desc:'نموذج بريد وكلمة مرور بتصميم أنيق وتوسيط مثالي.', skills:['Forms','Flexbox'], lessonId:null, group:'مشاريع مصغّرة' },
+  { title:'صفحة هبوط (Landing Page)', desc:'مشروع "قهوة الجزائر" الكامل: Hero، مميزات، وتذييل.', skills:['كل أساسيات HTML/CSS','Flexbox'], lessonId:15, group:'مشاريع متكاملة' },
+  { title:'موقع Portfolio شخصي', desc:'موقع لعرض أعمالك كمطوّر مبتدئ: من أنت، مشاريعك، وطريقة التواصل.', skills:['Grid','Responsive'], lessonId:16, group:'مشاريع متكاملة' },
+  { title:'موقع شركة', desc:'موقع تعريفي بشركة وهمية: من نحن، خدماتنا، آراء العملاء.', skills:['Grid','Flexbox','Animations'], lessonId:17, group:'مشاريع متكاملة' },
+  { title:'واجهة متجر إلكتروني', desc:'صفحة عرض منتجات بشبكة بطاقات وزر إضافة للسلة.', skills:['Grid','Buttons','Cards'], lessonId:18, group:'مشاريع متكاملة' },
+  { title:'موقع مدرسة', desc:'صفحة تعريفية لمؤسسة تعليمية: البرامج، التسجيل، التواصل.', skills:['Grid','Forms'], lessonId:null, group:'مشاريع متقدّمة (قريبًا)' },
+  { title:'موقع مطعم', desc:'موقع كامل لمطعم: القائمة، الحجز، الموقع والتواصل.', skills:['Grid','Gallery','Forms'], lessonId:null, group:'مشاريع متقدّمة (قريبًا)' },
+  { title:'موقع معرض سيارات', desc:'عرض سيارات للبيع ببطاقات غنية بالصور والمواصفات.', skills:['Grid','Cards','Gallery'], lessonId:null, group:'مشاريع متقدّمة (قريبًا)' },
+];

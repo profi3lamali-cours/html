@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شهادتك — احترف HTML وCSS في 20 ساعة</title>
+<link rel="icon" href="../icons/icon-32.png">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#14171C">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <img class="brand-mark" src="../icons/icon-192.png" alt="">
+      <span>احترف HTML وCSS<small>في 20 ساعة</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="lessons.html">الدروس</a>
+      <a href="snippets.html">مكتبة الأكواد</a>
+      <a href="editor.html">المحرر الحر</a>
+      <a href="projects.html">المشاريع</a>
+    </nav>
+  </div>
+</header>
+
+<section style="padding-top:50px;">
+  <div class="container" style="max-width:720px;">
+    <div id="certRoot"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-note">© 2026 احترف HTML وCSS في 20 ساعة — مبادئ أولية إعلام آلي · @prof.i3lam_ali</p>
+  </div>
+</footer>
+
+<script src="../js/config.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/lessons-data.js"></script>
+<script>
+  const pct = progressPercent(CURRENT_LESSON);
+  const root = document.getElementById('certRoot');
+  const nameSaved = Store.get('hcss20_name', '');
+
+  function draw(){
+    if(pct < 100){
+      root.innerHTML = `
+        <div class="card" style="padding:40px; text-align:center;">
+          <h1 style="font-size:1.5rem;">لست بعد جاهزًا لشهادتك 🎓</h1>
+          <p style="color:var(--text-muted); margin-bottom:20px;">أكملت حتى الآن ${pct}٪ من الدروس المتاحة. أكمل بقية الدروس لفتح شهادتك.</p>
+          <a class="btn btn-primary" href="lessons.html">تابع الدروس ←</a>
+        </div>`;
+      return;
+    }
+    root.innerHTML = `
+      <div class="card certificate">
+        <p style="color:var(--text-muted); font-family:var(--font-mono);">شهادة إتمام</p>
+        <h2>احترف HTML وCSS في 20 ساعة</h2>
+        <p style="margin-top:10px;">تُمنح هذه الشهادة إلى</p>
+        <div class="name" id="certName">${nameSaved || 'اسمك هنا'}</div>
+        <p style="color:var(--text-muted);">تقديرًا لإكمال المسار التعليمي الكامل بنجاح</p>
+        <div style="margin-top:26px; display:flex; gap:10px; justify-content:center;">
+          <input type="text" id="nameInput" placeholder="اكتب اسمك هنا" style="padding:10px 14px; border-radius:8px; border:1px solid var(--border); background:var(--surface); color:var(--text);">
+          <button class="btn btn-primary btn-sm" id="saveNameBtn">حفظ الاسم</button>
+        </div>
+      </div>`;
+    document.getElementById('saveNameBtn').addEventListener('click', ()=>{
+      const val = document.getElementById('nameInput').value.trim();
+      if(val){ Store.set('hcss20_name', val); document.getElementById('certName').textContent = val; showToast('تم حفظ اسمك على الشهادة 🎉'); }
+    });
+  }
+  draw();
+</script>
+</body>
+</html>
